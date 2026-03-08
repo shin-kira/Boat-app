@@ -1,0 +1,35 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Quasar build folders
+.quasar/
+dist/
+cordova/platforms/
+cordova/plugins/
+cordova/www/
+capacitor/www/
+
+# Firebase configuration & logs
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# ENV FILES (CRITICAL)
+.env
+.env.*
+! .env.example
